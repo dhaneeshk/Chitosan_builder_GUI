@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.sdf.tmp
+smoke_fit.sdf
+.venv/
+Temp/
+fit.sdf
+fit_avogadro.sdf
